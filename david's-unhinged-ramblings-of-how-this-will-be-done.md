@@ -1,10 +1,19 @@
 tl;dr everything (I think) that needs to be done to get this working, created by reverse engineering the OpenAthena android app.
 
 I need:
+
+
+x is lat
+y is long
+
 focal Length over X in pixels for alphax (calc is focalLength/mmWidthperPixel)
+
 focal Length over Y in pixels for alphay (calc is alphaX / pixelAspectRatio)
+
 scale Ratio for crops
+
 intrinsic Matrix is:
+
  double[] intrinsicMatrix = new double[9];
         intrinsicMatrix[0] = alpha_x;
 
@@ -27,16 +36,24 @@ intrinsic Matrix is:
 
 
 fx = intrinsics[0]
+
 fy = intristics[4]
+
 cx = intrinsics[2]
+
 cy = intrinics[5]
 
 xDistorted = x - cx
+
 yDisorted = y - cy
+
 yNormalized = (yDistorted)/fy
-xNormalized = (xDisorted/fx
+
+xNormalized = (xDisorted)/fx
+
 x and y undisorted = x and y disorted
-come back to line 733
+
+
 
 
 R1, R2, T1, and T2 are radial distortion and tangential distortion.
