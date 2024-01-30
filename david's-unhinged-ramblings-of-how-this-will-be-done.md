@@ -13,6 +13,7 @@ focal Length over Y in pixels for alphay (calc is alphaX / pixelAspectRatio)
 
 scale Ratio for crops
 
+not sure if the following code is useful, but leaving it here for now:
 intrinsic Matrix is:
 
  double[] intrinsicMatrix = new double[9];
@@ -35,15 +36,15 @@ intrinsic Matrix is:
 
         intrinsicMatrix[8] = 1.0d;
 
+(not sure if the intrisicMatrix is used anywhere else, leaving it here for now)
 
+fx = alpha_x
 
-fx = intrinsics[0]
+fy = alpha_y
 
-fy = intristics[4]
+cx = imageWidth/2.0
 
-cx = intrinsics[2]
-
-cy = intrinics[5]
+cy = imageHeight/2.0
 
 xDistorted = x - cx
 
@@ -58,7 +59,8 @@ x and y undisorted = x and y disorted
 
 
 
-R1, R2, T1, and T2 are radial distortion and tangential distortion.
+R1, R2, T1, and T2 are radial distortion and tangential distortion.\
+for the OAK-D Pro: (insert numbers here when I have them)
 
 
 
