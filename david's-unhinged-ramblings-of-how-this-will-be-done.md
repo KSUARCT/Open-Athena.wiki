@@ -3,8 +3,9 @@ tl;dr everything (I think) that needs to be done to get this working, created by
 I need:
 
 
-x is lat
-y is long
+x is pixel selection on X axis
+
+y is pixel selection on Y axis
 
 focal Length over X in pixels for alphax (calc is focalLength/mmWidthperPixel)
 
@@ -15,6 +16,7 @@ scale Ratio for crops
 intrinsic Matrix is:
 
  double[] intrinsicMatrix = new double[9];
+
         intrinsicMatrix[0] = alpha_x;
 
         intrinsicMatrix[1] = 0.0d; // gamma, the skew coefficient between the x and the y axis, and is often 0.
